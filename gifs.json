@@ -152,7 +152,7 @@
       "name": "internetkid",
       "url": "https://media.giphy.com/media/XreQmk7ETCak0/giphy.gif",
       "description": "internet kid on computer giving a thumbs up",
-      "active": 1
+      "active": 0
     },
     {
       "_id": 22,
@@ -271,7 +271,7 @@
       "name": "eating",
       "url": "https://media.giphy.com/media/GCvktC0KFy9l6/giphy.gif",
       "description": "Random Asian guy eating and giving a thumbs up",
-      "active": 1
+      "active": 0
     },
     {
       "_id": 39,
@@ -1048,7 +1048,7 @@
       "name": "mind-too-blown",
       "url": "https://media.giphy.com/media/xT0xeJpnrWC4XWblEk/giphy-downsized-large.gif",
       "description": "Mind Blown",
-      "active": 1
+      "active": 0
     },
     {
       "_id": 150,
